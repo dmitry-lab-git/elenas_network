@@ -4,6 +4,14 @@ const translations = {
         nav_audience: "Для кого",
         nav_system: "Система",
         nav_start: "Как начать",
+        nav_materials: "Материалы",
+        mat_title: "Статьи и материалы",
+        mat_desc: "Полезные гайды, исследования и презентации о здоровье и концепции долголетия",
+        mat1_tag: "PDF-гайд • Здоровье",
+        mat1_title: "Концепция активного долголетия (Longevity)",
+        mat1_text: "Обзорный документ о системном подходе к ресурсному состоянию организма, профилактике и поддержанию качества жизни.",
+        btn_read_pdf: "Читать PDF",
+        btn_download_pdf: "Скачать",
         nav_contact: "Связаться",
         hero_badge: "Партнерство с Greenway • Павлодар и весь мир",
         hero_title: 'Развитие бизнеса в команде <span class="accent">Елены Мелиховой</span>',
@@ -67,6 +75,14 @@ const translations = {
         nav_audience: "Formats",
         nav_system: "System",
         nav_start: "How to Start",
+        nav_materials: "Materials",
+        mat_title: "Articles & Materials",
+        mat_desc: "Useful guides, research, and presentations on health and longevity concepts",
+        mat1_tag: "PDF Guide • Health",
+        mat1_title: "Active Longevity Concept",
+        mat1_text: "An overview document on a systematic approach to body vitality, prevention, and maintaining quality of life.",
+        btn_read_pdf: "Read PDF",
+        btn_download_pdf: "Download",
         nav_contact: "Contact",
         hero_badge: "Greenway Partnership • Pavlodar & Worldwide",
         hero_title: 'Business Development with <span class="accent">Elena Melikhova</span>',
@@ -248,7 +264,7 @@ document.addEventListener('DOMContentLoaded', () => {
         }
 
         // 4. Подсветка активного пункта меню при скролле
-        const anchors = ['achievements', 'audience', 'system', 'start']
+        const anchors = ['achievements', 'audience', 'system', 'start', 'materials']
             .map(id => document.getElementById(id))
             .filter(Boolean);
         const allNavLinks = document.querySelectorAll('.nav__link, .mobile-nav__link');

@@ -37,6 +37,7 @@ a:focus-visible, button:focus-visible {
 #audience,
 #system,
 #start,
+#materials,
 #choice {
     scroll-margin-top: 30px;
 }
@@ -696,6 +697,49 @@ a:focus-visible, button:focus-visible {
     letter-spacing: 0.02em;
 }
 
+
+.materials-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.material-card {
+    background: var(--bg-white);
+    padding: 28px;
+    border-radius: var(--radius);
+    border: 1px solid var(--border);
+    border-top: 3px solid var(--primary);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.material-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(21, 96, 62, 0.06);
+}
+
+.material-card h3 {
+    font-size: 1.2rem;
+    color: var(--text-main);
+    margin-bottom: 10px;
+    line-height: 1.35;
+}
+
+.material-card p {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    margin-bottom: 24px;
+}
+
+.material-card__actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
 /* Адаптив */
 @media (max-width: 1024px) {
     .nav--desktop {
@@ -743,6 +787,7 @@ a:focus-visible, button:focus-visible {
     #audience,
     #system,
     #start,
+    #materials,
     #choice {
         scroll-margin-top: 20px;
     }
@@ -852,7 +897,8 @@ a:focus-visible, button:focus-visible {
     .cards-grid,
     .features-list,
     .steps-grid,
-    .fork-grid {
+    .fork-grid,
+    .materials-grid {
         grid-template-columns: 1fr;
         gap: 18px;
     }
@@ -863,7 +909,8 @@ a:focus-visible, button:focus-visible {
 
     .stat-card,
     .card,
-    .fork-card {
+    .fork-card,
+    .material-card {
         padding: 20px;
     }
 
